@@ -1,0 +1,12 @@
+# Your videos and everything made from them stay local.
+videos/
+work/
+clips/
+
+# Your card's Bluetooth address (written by `mcvid.py find`).
+.card-address
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,18 @@
+[project]
+name = "uwu-monicard"
+version = "0.1.0"
+description = "Cut clips from any video and upload them to a MoniCard (魔力卡) badge over Bluetooth"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  # Exact versions; uv.lock pins every transitive dependency with hashes.
+  "bleak==3.1.0",
+  # monicard-cli at the commit that was reviewed (see README). Pinned by commit
+  # hash, so later pushes upstream can't change what gets installed.
+  "monicard @ git+https://github.com/bmanturner/monicard-cli@05259c17a3106588420960abfbca78f0e5975cec",
+]
+
+[tool.uv]
+# A folder of scripts, not an installable package.
+package = false
